@@ -283,7 +283,7 @@ function yt(q){return"https://www.youtube.com/results?search_query="+encodeURICo
 function ytId(u){u=String(u||"");var m=u.match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/);return m?m[1]:(/^[\w-]{11}$/.test(u)?u:"")}
 function artHtml(a){var id=ytId(a.yt),q=a.song?a.n+" "+a.song:a.q,h='<div class="more"><div class="mi"><div class="role">'+a.role+'</div>';
  if(a.song)h+='<div class="song">Дуу: <b>«'+a.song+'»</b></div>';
- if(id)h+='<div class="ytp" data-id="'+id+'" style="background-image:url(https://i.ytimg.com/vi/'+id+'/hqdefault.jpg)"><b>▶</b><span>'+(a.song||a.n)+'</span></div><button class="unm" type="button">🔊 Дуутай болгох</button><a class="alt" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v='+id+'">YouTube дээр нээх ↗</a>';
+ if(id)h+='<div class="ytp" data-id="'+id+'" style="background-image:url(https://i.ytimg.com/vi/'+id+'/hqdefault.jpg)"><b>▶</b><span>'+(a.song||a.n)+'</span></div><button class="unm" type="button">🔊 Тоглуулах</button><a class="alt" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v='+id+'">YouTube дээр нээх ↗</a>';
  else h+='<a class="btn s" target="_blank" rel="noopener" href="'+yt(q)+'">▶ Дуунуудыг сонсох</a>';
  return h+'</div></div>'}
 function ytStop(p){if(p._h===undefined)return;p.innerHTML=p._h;p._h=undefined;var it=p.closest(".it");if(it)it.classList.remove("playing")}
