@@ -183,7 +183,7 @@ html{background:#0b3b3a}
 <section class="hero">
   <img class="logo rv" data-logo alt="" width="96" height="96" style="margin-bottom:10px">
   <p class="small rv">Монголфарм ХХК</p>
-  <h1 class="gold rv" style="margin-top:8px">Шинэ жилийн<br>баярын үдэшлэг</h1>
+  <h1 class="gold rv" style="margin-top:8px">Шинэ жилийн<br>баярын цэнгүүн</h1>
   <div class="gold yr rv">2027</div>
   <div class="tri rv"></div>
   <p class="rv" style="font-size:1.25rem;color:var(--pale)" id="d1"></p>
@@ -195,9 +195,10 @@ html{background:#0b3b3a}
 <section>
   <div class="plate rv">
     <h2 class="gold">Урилга</h2>
-    <p>Эрхэм хүндэт хамт олон, түнш байгууллагын төлөөлөгч нар аа,</p>
-    <p>«Монголфарм» ХХК хуучин оноо үдэж, шинэ оноо угтах Шинэ жилийн баярын үдэшлэгтээ Таныг хүрэлцэн ирэхийг хүндэтгэн урьж байна.</p>
-    <p>Бид бүхний хамтдаа бүтээсэн амжилтаа эргэн дурсаж, дуу хөгжим, бүжиг, хөгжилтэй шөнийг хамтдаа өнгөрүүлье.</p>
+<p>Эрхэм хүндэт хамт олон, эрхэм түншүүд Та бүхнийг,</p>
+<p>Улиран одож буй оны ололт амжилт, дурсамж бүтээлээ хамтдаа эргэн дурсаж, ирж буй шинэ оноо баяр хөөр, итгэл найдвар дүүрэн угтах <strong>«Монголфарм» ХХК-ийн Шинэ жилийн баярын цэнгүүнд</strong> хүрэлцэн ирэхийг урьж байна.</p>
+<p>Хамтын хөдөлмөрөөр бүтээсэн амжилтаа тэмдэглэж, баярын хөг аялгуу, инээд хөөр, аз жаргал дүүрэн нэгэн мартагдашгүй үдшийг хамтдаа өнгөрүүлцгээе.</p>
+<p><strong>Шинэ жилийн баярын цэнгүүнээр уулзацгаая!</strong></p>
     <div class="tri"></div>
     <p style="color:var(--gold);margin:0">Хүндэтгэсэн, Монголфарм ХХК</p>
   </div>
@@ -235,7 +236,7 @@ html{background:#0b3b3a}
   <h2 class="gold rv" id="dcTitle" style="font-size:1.6rem;line-height:1.3"></h2>
   <p class="rv" id="dcNote" style="color:var(--muted)"></p>
   <div class="dcols rv" id="dcCols"></div>
-  <p class="rv" style="margin:20px 0 6px">Та хэн бэ? Танд санал болгох загваруудыг үзье</p>
+  <p class="rv" style="margin:20px 0 6px">Танд санал болгох загваруудыг үзье. Хүйсээ сонгоод дарна уу.</p>
   <div class="gsel rv"><button class="btn s" data-g="m" type="button">👨 Эрэгтэй</button><button class="btn s o" data-g="f" type="button">👩 Эмэгтэй</button></div>
   <div id="dcStage" style="display:none">
     <div class="figs" id="figs"></div>
@@ -250,7 +251,7 @@ html{background:#0b3b3a}
     <p style="color:var(--muted);margin-top:0">Суудлаа баталгаажуулна уу.</p>
     <input id="rn" placeholder="Таны нэр" autocomplete="name">
     <input id="rp" placeholder="Утасны дугаар" inputmode="tel" autocomplete="tel">
-    <div class="ch"><button type="button" class="on" data-v="Ирнэ">Ирнэ 🥂</button><button type="button" data-v="Чадахгүй">Чадахгүй</button></div>
+    <div class="ch"><button type="button" class="on" data-v="Ирнэ">Ирнэ 🥂</button><button type="button" data-v="Чадахгүй">Арай амжихгүй нь ээ</button></div>
     <button class="btn" id="send" style="width:100%;margin-top:8px">Илгээх</button>
     <p id="note"></p>
   </div>
@@ -292,7 +293,7 @@ html{background:#0b3b3a}
   <p id="wnote" style="color:var(--gold);min-height:1.4em;margin:8px 0 0"></p>
   <div class="tri" style="margin-top:34px"></div>
   <p class="small">Монголфарм ХХК · 2027</p>
-  <p style="color:var(--muted)">Шинэ жилийн шөнө уулзъя! 🥂</p>
+  <p style="color:var(--muted)">Шинэ жилийн орой уулзъя! 🥂</p>
 </section>
 </main>
 
@@ -302,13 +303,14 @@ var CFG={
   date:"2026.12.11 · Баасан гараг · 18:00",
   start:"2026-12-11T18:00:00+08:00",
   venue:"TumenEkh Eventhall",
-  MUSIC_SRC:"happynewyear.mp3",   // Шинэ жилийн дууны MP3 — урилгын файлтай нэг хавтсанд тавина. Файл олдохгүй бол синтезлэсэн аяа тоглоно.
+  mapUrl:"https://maps.app.goo.gl/v5jDkXhMCv828EUKA",
+  MUSIC_SRC:"newyear.mp3",   // Шинэ жилийн дууны MP3 — урилгын файлтай нэг хавтсанд тавина. Файл олдохгүй бол синтезлэсэн аяа тоглоно.
   SCRIPT_URL:"",   // ирцийн бүртгэлийг Google Sheets-д хадгалах Apps Script хаяг (дараа нь тавина)
   acts:[
    {n:"Угтах цаг",s:"18:00 – 18:40",items:[
     {t:"18:00",i:"🥂",h:"Угтах вино",p:"TumenEkh Eventhall",c:"#00aeef"},
     {t:"18:20",i:"🎙️",h:"Нээлт · Захирлын мэндчилгээ",p:"Хөтлөгч Цасчихэр",c:"#ee3237"},
-    {t:"18:30",i:"💃",h:"Бүжиг",p:"Хатантуул",c:"#00a651"}]},
+    {t:"18:30",i:"💃",h:"Бүжиг",p:"Хатантуул",c:"#00a651",art:{n:"Хатантуул",role:"Бүжиг",song:"",yt:"uRoustmHTJs",q:"Хатантуул бүжиг"}}]},
    {n:"Тоглолт",s:"18:40 – 20:30",items:[
     {t:"18:40",i:"🎤",h:"Дуучин JOJO",chip:"4-5 дуу",c:"#f2cd6b",art:{n:"JOJO",role:"Дуучин",song:"Wine & Jazz · Францын үдэш",yt:"E8FJ7eVO2H8",q:"JOJO дуучин Монгол"}},
     {t:"19:00",i:"💃",h:"Бүжиг",p:"Хатантуул",c:"#00aeef"},
@@ -330,7 +332,7 @@ var $=function(i){return document.getElementById(i)};
 
 $("d1").textContent=$("d2").textContent=CFG.date;
 $("v1").textContent=$("v2").textContent=CFG.venue;
-$("map").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(CFG.venue+" Ulaanbaatar");
+$("map").href=CFG.mapUrl||("https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(CFG.venue+" Ulaanbaatar"));
 var dt=new Date(CFG.start),fm=function(d){return d.toISOString().replace(/[-:]|\.\d{3}/g,"")};
 $("cal").href="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent("Монголфарм — Шинэ жилийн баяр 2027")+"&dates="+fm(dt)+"/"+fm(new Date(dt.getTime()+6*3600e3))+"&location="+encodeURIComponent(CFG.venue);
 
@@ -515,8 +517,7 @@ function buildBase(){var c=bxx,W=1080,H=1350;c.clearRect(0,0,W,H);
  c.fillStyle="#fff1c1";for(var i=0;i<30;i++){var px=rnd()*W,py=rnd()*H;if(px>120&&px<W-120&&py>100&&py<H-70)continue;star4(c,px,py,6+rnd()*15)}
  c.textBaseline="alphabetic";c.fillStyle="#fff1c1";c.font="bold 30px Georgia,serif";spT(c,"МОНГОЛФАРМ ХХК",W/2,130,8);
  c.fillStyle=gg;c.textAlign="center";c.font="bold 76px Georgia,serif";c.fillText("Шинэ жилийн баяр",W/2,218);c.font="bold 124px Georgia,serif";c.fillText("2027",W/2,342);
- var nm=$("sfName").value.trim();if(nm){c.fillStyle="#fff";c.font="bold 60px Georgia,serif";c.textAlign="center";c.fillText(nm,W/2,H-178)}
- c.fillStyle="#fff1c1";c.font="30px Georgia,serif";c.textAlign="center";c.fillText(CFG.date.split(" · ").slice(0,2).join(" · ")+" · "+CFG.venue,W/2,H-112);
+ var nm=$("sfName").value.trim();if(nm){c.fillStyle="#fff";c.font="bold 60px Georgia,serif";c.textAlign="center";c.fillText(nm,W/2,H-140)}
  if(logoImg.complete&&logoImg.naturalWidth)c.drawImage(logoImg,W-190,H-262,110,110);
  sfC.width=1080;sfC.height=1350;sfC.style.display="block";$("sfTools").style.display="block";$("sfOut").style.display="flex";$("sfHint").style.display="block";compose(true)}
 function compose(showSel){sx.clearRect(0,0,1080,1350);sx.drawImage(base,0,0);
