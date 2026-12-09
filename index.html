@@ -240,7 +240,7 @@ html{background:#0b3b3a}
   <h2 class="gold rv" style="font-size:1.9rem;letter-spacing:.06em">Хөтөлбөр</h2>
   <div class="tri rv"></div>
   <div id="prog"></div>
-  <div class="stats rv" id="stats"></div>
+  <!-- <div class="stats rv" id="stats"></div> -->
 </section>
 
 <section id="dresssec">
@@ -377,7 +377,7 @@ $("prog").innerHTML=CFG.acts.map(function(a){
  return '<div class="act rv"><div class="nm gold">'+a.n+'</div><div class="sb">'+a.s+'</div></div><div class="tl"><div class="fill"></div>'+
  a.items.map(function(x){total++;return '<div class="it rv'+(x.star?' star':'')+(x.art?' art':'')+'" style="--c:'+x.c+'"><div class="tm">'+x.t+'</div><div class="dot">'+x.i+'</div><div class="cd"><h3>'+x.h+'</h3>'+(x.p?'<p>'+x.p+'</p>':'')+(x.chip?'<span class="chip">'+x.chip+'</span>':'')+(x.art?'<span class="chip lis">▶ автоматаар тоглоно</span>'+artHtml(x.art):'')+'</div></div>'}).join("")+'</div>'}).join("");
 document.querySelectorAll(".it.art").forEach(function(el){el.classList.add("open");if(vio)vio.observe(el)});
-$("stats").innerHTML='<div><b data-to="'+total+'">0</b><span>үйл явдал</span></div><div><b data-to="6">0</b><span>цаг</span></div><div><b data-to="12">0</b><span>азтан</span></div>';
+// $("stats").innerHTML='<div><b data-to="'+total+'">0</b><span>үйл явдал</span></div><div><b data-to="6">0</b><span>цаг</span></div><div><b data-to="12">0</b><span>азтан</span></div>';
 
 // Countdown
 function tick(){var s=Math.max(0,Math.floor((dt-new Date())/1e3)),v=[s/86400|0,s%86400/3600|0,s%3600/60|0,s%60],l=["хоног","цаг","минут","секунд"];
