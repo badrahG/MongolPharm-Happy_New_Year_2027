@@ -573,7 +573,7 @@ $("sfShare").onclick=function(){if(!sfBlob)return;var f=new File([sfBlob],"monol
 // ===== Хувцаслалт: хүйсээ сонгоход санамсаргүй загварууд эргэлдэж гарна =====
 // ЭНД ӨӨРЧИЛНӨ (жинхэнэ хувцаслалтаар солино):
 var DRESS={title:"Гоёмсог баярын хувцаслалт",note:"Алтлаг, номин ногоон, хар өнгө давамгайлсан гоёмсог хувцаслалт",
- colors:[{n:"Алтлаг",c:"#d4a93a"},{n:"Номин ногоон",c:"#0e7a66"},{n:"Хар",c:"#1a1a22"},{n:"Шампан",c:"#efe3c4"}]};
+ colors:[{n:"Алтлаг",c:"#d4a93a"},{n:"Номин ногоон",c:"#0e7a66"},{n:"Хар",c:"#1a1a22"},{n:"Beige",c:"#efe3c4"}]};
 var SKN="#ead9c7",DK="#1a1a22";
 function shade(c,a){var n=parseInt(c.slice(1),16),r=Math.max(0,Math.min(255,(n>>16)+a)),g=Math.max(0,Math.min(255,((n>>8)&255)+a)),b=Math.max(0,Math.min(255,(n&255)+a));return"#"+((1<<24)|(r<<16)|(g<<8)|b).toString(16).slice(1)}
 function pick(a){return a[Math.floor(Math.random()*a.length)]}
@@ -586,7 +586,7 @@ function legsF(a,y){return'<path d="M47 '+y+'L58 '+y+'L56 268L50 268Z" fill="'+S
 var FEM=[
  {n:"Урт гоёлын даашинз",f:function(m,a){return armsF(SKN)+bodF(m)+'<path d="M45 122L75 122Q92 195 102 276L18 276Q28 195 45 122Z" fill="'+m+'"/><path d="M62 124Q70 200 76 276L98 276Q92 195 75 122Z" fill="rgba(255,255,255,.07)"/><rect x="45" y="118" width="30" height="7" rx="3" fill="'+a+'"/><path d="M48 65Q60 77 72 65" fill="none" stroke="'+a+'" stroke-width="2.2"/><path d="M18 276H102" stroke="'+a+'" stroke-width="3"/>'}},
  {n:"Коктейль даашинз",f:function(m,a){return armsF(SKN)+legsF(a,196)+bodF(m)+'<path d="M46 122L74 122L92 198L28 198Z" fill="'+m+'"/><rect x="45" y="118" width="30" height="7" rx="3" fill="'+a+'"/><path d="M28 198H92" stroke="'+a+'" stroke-width="3"/><path d="M48 65Q60 77 72 65" fill="none" stroke="'+a+'" stroke-width="2.2"/>'}},
- {n:"Жампсүүт (бүтэн хослол)",f:function(m,a){return armsF(SKN)+bodF(m)+'<path d="M46 122L60 124L62 272L32 272Z" fill="'+m+'"/><path d="M60 124L74 122L88 272L58 272Z" fill="'+m+'"/><rect x="45" y="118" width="30" height="8" rx="3" fill="'+a+'"/><path d="M32 272L62 272L62 281L29 281Z" fill="'+a+'"/><path d="M58 272L88 272L91 281L58 281Z" fill="'+a+'"/>'}},
+ {n:"(Бүтэн хослол)",f:function(m,a){return armsF(SKN)+bodF(m)+'<path d="M46 122L60 124L62 272L32 272Z" fill="'+m+'"/><path d="M60 124L74 122L88 272L58 272Z" fill="'+m+'"/><rect x="45" y="118" width="30" height="8" rx="3" fill="'+a+'"/><path d="M32 272L62 272L62 281L29 281Z" fill="'+a+'"/><path d="M58 272L88 272L91 281L58 281Z" fill="'+a+'"/>'}},
  {n:"Пиджак + банзал",f:function(m,a){return armsF(m)+legsF(a,205)+'<path d="M40 64Q60 58 80 64L75 124Q60 130 45 124Z" fill="#f4efe4"/><path d="M46 126L74 126L78 205L42 205Z" fill="'+DK+'"/><path d="M40 64L37 130L50 132L60 100L70 132L83 130L80 64Q60 58 40 64Z" fill="'+m+'"/><circle cx="48" cy="84" r="3.5" fill="'+a+'"/>'}}
 ];
 function armsM(c){return'<path d="M32 64L22 150L35 153L42 70Z" fill="'+c+'"/><path d="M88 64L98 150L85 153L78 70Z" fill="'+c+'"/><circle cx="28" cy="156" r="6" fill="'+SKN+'"/><circle cx="92" cy="156" r="6" fill="'+SKN+'"/>'}
